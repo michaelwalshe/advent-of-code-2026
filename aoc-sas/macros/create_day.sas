@@ -4,7 +4,7 @@
     
     %* Copy sample directory for this day;
     %if not %sysfunc(fileexist(&root.\&day_name.)) %then %do;
-        %sysExec xcopy "&root.\day00\*.*"  "&root.\&day_name.\*.*" /s;
+        %sysexec xcopy "&root.\day00\*.*"  "&root.\&day_name.\*.*" /s;
     %end;
     %else %do;
         %put %str(E)RROR: Directory already exists;
@@ -18,6 +18,6 @@
         method="get"
         out=out
     ;
-        headers "Cookie"="%_get_cookie()";
+        headers "Cookie"="%get_cookie()";
     run;
 %mend create_day;

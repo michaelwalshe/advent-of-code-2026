@@ -1,4 +1,4 @@
-%let root = C:\Users\Michael.Walshe\source\personal\advent-of-code-2022\aoc-sas;
+%let root = C:\Users\Michael.Walshe\source\personal\advent-of-code-2026\aoc-sas;
 
 * Read file into input dataset;
 
@@ -21,15 +21,15 @@ run;
 
 
 %macro compute(input);
-data out;
-    set &input. end=eof;
-    retain total;
+    data out;
+        set &input. end=eof;
+        retain total;
 
-    if eof then
-        call symputx('result', total, 'g');
-run;
+        if eof then
+            call symputx('result', total, 'g');
+    run;
 
-%get(part1, res, result);
+    %*let result = %get(out, total);
 %mend compute;
 
 

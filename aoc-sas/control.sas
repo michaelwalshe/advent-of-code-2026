@@ -1,5 +1,5 @@
 * Location of project;
-%let root = C:\Users\Michael.Walshe\source\personal\advent-of-code-2022\aoc-sas;
+%let root = C:\Users\Michael.Walshe\source\personal\advent-of-code-2026\aoc-sas;
 
 * Autocall macro library;
 filename macros "&root/macros";
@@ -10,4 +10,4 @@ options mautosource
 	    fmtsearch=(shared)
 	    msglevel=i;
 
-%create_day(2023, 8);
+%create_day(2026, 1);
