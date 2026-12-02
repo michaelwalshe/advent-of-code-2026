@@ -1,3 +1,8 @@
+from pathlib import Path
+
 import support
 
-support.create_day(1)
+ROOT = Path(__file__).parent
+YEAR = 2026
+
+support.create_day(2, year=YEAR, root=ROOT)
