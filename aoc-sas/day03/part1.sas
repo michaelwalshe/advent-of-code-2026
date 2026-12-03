@@ -29,8 +29,8 @@ run;
 
     data _null_;
         set &input (obs = 1) nobs=nobs;
-        call symputx("ncol", nobs);
-        call symputx("nrow", length(x));
+        call symputx("nrow", nobs);
+        call symputx("ncol", length(x));
     run;
 
     data parsed;
