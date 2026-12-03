@@ -1,3 +1,4 @@
+/* Get first obs of a variable from a dataset */
 %macro get(ds, var);
     %global __outvar;
     %let rc = %sysfunc(dosubl(%nrstr(
