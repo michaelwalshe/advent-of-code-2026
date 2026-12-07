@@ -5,4 +5,4 @@ import support
 ROOT = Path(__file__).parent
 YEAR = 2026
 
-support.create_day(2, year=YEAR, root=ROOT)
+support.create_day(4, year=YEAR, root=ROOT)
