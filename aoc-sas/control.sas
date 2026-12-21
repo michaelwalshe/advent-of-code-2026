@@ -10,4 +10,4 @@ options mautosource
 	    fmtsearch=(shared)
 	    msglevel=i;
 
-%create_day(2026, 3);
+%create_day(2026, 7);
