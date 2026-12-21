@@ -44,3 +44,12 @@ get_input <- function(day) {
 get_cookie_header <- function() {
   readLines(here::here(".env"))
 }
+
+format_coords_hash <- function(x, y) {
+  coords <- cbind(x, y)
+
+  grid <- matrix(".", nrow = max(y) - min(y) + 1, ncol = max(x) - min(x) + 1)
+  grid[cbind(y - min(y) + 1, x - min(x) + 1)] <- "#"
+
+  paste(apply(grid, 1, paste, collapse = ""), collapse = "\n")
+}

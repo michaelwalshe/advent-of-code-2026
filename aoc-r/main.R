@@ -3,4 +3,4 @@ library(here)
 
 source(here("R", "utils.R"))
 
-create_day(5)
+create_day(6)
